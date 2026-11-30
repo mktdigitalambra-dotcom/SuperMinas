@@ -143,6 +143,11 @@
   .creative-caption{ margin-top:8px; font-size:10px; color:var(--sub); display:flex; align-items:center; gap:6px; }
   .contrato-grid.c3{ grid-template-columns:1fr 1fr 1fr; }
   @media(max-width:900px){ .contrato-grid.c3{ grid-template-columns:1fr; } }
+  .tag-bf{ display:inline-block; padding:2px 9px; border-radius:10px; font-size:10px; font-weight:700; white-space:nowrap; }
+  .tag-black{ background:#1a1a2e; color:#ffc400; }
+  tbody tr.row-bf td{ background:#ffe08a !important; font-weight:600; }
+  tbody tr.row-bf td:first-child{ box-shadow:inset 4px 0 0 #1a1a2e; }
+  .obs-line{ font-size:10.5px; color:#666; margin:8px 2px 0; line-height:1.5; }
 </style>
 </head>
 <body>
@@ -158,7 +163,7 @@
       </div>
     </div>
     <div class="status-list">
-      <div class="badge badge-on">🟢 Programática · em andamento · veiculação desde 15/09/2026 (dados até 14/11)</div>
+      <div class="badge badge-on">🟢 Programática · em andamento · veiculação desde 15/09/2026 (dados até 28/11)</div>
       <div class="badge badge-off">🟡 Rich Media · mídia fechada · veiculação 18/09 a 11/11/2026</div>
     </div>
   </div>
@@ -171,22 +176,22 @@
   <!-- ══════════════════════ TAB: PROGRAMÁTICA ══════════════════════ -->
   <div class="tabpanel active" id="panel-prog">
 
-    <div class="section-title">OVERVIEW <span class="st-period">15/09 a 14/11/2026</span></div>
+    <div class="section-title">OVERVIEW <span class="st-period">15/09 a 28/11/2026</span></div>
     <div class="content">
       <a class="btn-report" href="https://portal.publya.com/report/campaign/super-minas-cap/v2/b4ed95fb-08a2-442f-aba0-baecad2b4676" target="_blank" rel="noopener">
         <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 3H4a1 1 0 00-1 1v12a1 1 0 001 1h12a1 1 0 001-1v-5"/><path d="M12 3h5v5"/><path d="M8.5 11.5L17 3"/></svg>
         Ver relatório detalhado na Publya
       </a>
       <div class="kpi-grid g5">
-        <div class="kpi accent-prog"><div class="kpi-label">Investimento</div><div class="kpi-value">R$ 13.483</div><div class="kpi-note">Publya</div></div>
-        <div class="kpi accent-prog"><div class="kpi-label">Cliques</div><div class="kpi-value">15.211</div></div>
-        <div class="kpi accent-prog"><div class="kpi-label">Impressões</div><div class="kpi-value">1.632.741</div></div>
-        <div class="kpi accent-prog"><div class="kpi-label">CPM</div><div class="kpi-value">R$ 8,26</div><div class="kpi-note">Investimento / Impressões × 1.000</div></div>
-        <div class="kpi accent-prog"><div class="kpi-label">CPC</div><div class="kpi-value">R$ 0,89</div></div>
-        <div class="kpi accent-prog"><div class="kpi-label">CTR</div><div class="kpi-value">0,93%</div></div>
-        <div class="kpi accent-prog"><div class="kpi-label">Sessões</div><div class="kpi-value">8.486</div><div class="kpi-note">GA4</div></div>
-        <div class="kpi accent-prog"><div class="kpi-label">Custo por Visita</div><div class="kpi-value">R$ 1,59</div><div class="kpi-note">Investimento / Sessões</div></div>
-        <div class="kpi accent-prog"><div class="kpi-label">Taxa de Engajamento</div><div class="kpi-value">13,2%</div><div class="kpi-note">GA4</div></div>
+        <div class="kpi accent-prog"><div class="kpi-label">Investimento</div><div class="kpi-value">R$ 16.993</div><div class="kpi-note">Publya</div></div>
+        <div class="kpi accent-prog"><div class="kpi-label">Cliques</div><div class="kpi-value">19.373</div></div>
+        <div class="kpi accent-prog"><div class="kpi-label">Impressões</div><div class="kpi-value">1.880.291</div></div>
+        <div class="kpi accent-prog"><div class="kpi-label">CPM</div><div class="kpi-value">R$ 9,04</div><div class="kpi-note">Investimento / Impressões × 1.000</div></div>
+        <div class="kpi accent-prog"><div class="kpi-label">CPC</div><div class="kpi-value">R$ 0,88</div></div>
+        <div class="kpi accent-prog"><div class="kpi-label">CTR</div><div class="kpi-value">1,03%</div></div>
+        <div class="kpi accent-prog"><div class="kpi-label">Sessões</div><div class="kpi-value">9.982</div><div class="kpi-note">GA4</div></div>
+        <div class="kpi accent-prog"><div class="kpi-label">Custo por Visita</div><div class="kpi-value">R$ 1,70</div><div class="kpi-note">Investimento / Sessões</div></div>
+        <div class="kpi accent-prog"><div class="kpi-label">Taxa de Engajamento</div><div class="kpi-value">17,4%</div><div class="kpi-note">GA4</div></div>
       </div>
     </div>
 
@@ -196,20 +201,20 @@
         <div class="contrato-grid c3">
           <div>
             <div class="contrato-item">
-              <div class="contrato-labels"><span class="l1">Investimento</span><span class="l2">R$ 13.483 / R$ 10.000</span></div>
-              <div class="bar-track"><div class="bar-fill prog" style="width:100.0%;"><span class="bar-pct">134,8%</span></div></div>
+              <div class="contrato-labels"><span class="l1">Investimento</span><span class="l2">R$ 16.993 / R$ 10.000</span></div>
+              <div class="bar-track"><div class="bar-fill prog" style="width:100.0%;"><span class="bar-pct">169,9%</span></div></div>
             </div>
           </div>
           <div>
             <div class="contrato-item">
-              <div class="contrato-labels"><span class="l1">Impressões</span><span class="l2">1.632.741 / 1.478.197</span></div>
-              <div class="bar-track"><div class="bar-fill prog" style="width:100.0%;"><span class="bar-pct">110,5%</span></div></div>
+              <div class="contrato-labels"><span class="l1">Impressões</span><span class="l2">1.880.291 / 1.478.197</span></div>
+              <div class="bar-track"><div class="bar-fill prog" style="width:100.0%;"><span class="bar-pct">127,2%</span></div></div>
             </div>
           </div>
           <div>
             <div class="contrato-item">
-              <div class="contrato-labels"><span class="l1">CPM</span><span class="l2">R$ 8,26 / R$ 6,76</span></div>
-              <div class="bar-track"><div class="bar-fill prog" style="width:100.0%;"><span class="bar-pct">122,1%</span></div></div>
+              <div class="contrato-labels"><span class="l1">CPM</span><span class="l2">R$ 9,04 / R$ 6,76</span></div>
+              <div class="bar-track"><div class="bar-fill prog" style="width:100.0%;"><span class="bar-pct">133,6%</span></div></div>
             </div>
           </div>
         </div>
@@ -256,41 +261,48 @@
               <td class="num">R$ 1.247,58</td><td class="num">1.731</td><td class="num">179.065</td><td class="num">R$ 6,97</td>
               <td class="num">R$ 0,72</td><td class="num">0,97%</td><td class="num">839</td><td class="num">R$ 1,49</td><td class="num">17,6%</td>
             </tr>
-            <tr><td>Edição 459</td><td>25/10/2026</td><td>18/10 a 24/10</td><td class="num">R$ 1.239,76</td><td class="num">1.666</td><td class="num">111.471</td><td class="num">R$ 11,12</td><td class="num">R$ 0,74</td><td class="num">1,49%</td><td class="num">733</td><td class="num">R$ 1,69</td><td class="num">13,6%</td></tr>
-            <tr><td>Edição 460</td><td>01/11/2026</td><td>25/10 a 31/10</td><td class="num">R$ 1.721,95</td><td class="num">2.133</td><td class="num">152.493</td><td class="num">R$ 11,29</td><td class="num">R$ 0,81</td><td class="num">1,40%</td><td class="num">957</td><td class="num">R$ 1,80</td><td class="num">14,0%</td></tr>
-            <tr><td>Edição 461</td><td>08/11/2026</td><td>01/11 a 07/11</td><td class="num">R$ 1.745,51</td><td class="num">2.415</td><td class="num">157.204</td><td class="num">R$ 11,10</td><td class="num">R$ 0,72</td><td class="num">1,54%</td><td class="num">1.206</td><td class="num">R$ 1,45</td><td class="num">14,4%</td></tr>
-            <tr><td>Edição 462</td><td>15/11/2026</td><td>08/11 a 14/11</td><td class="num">R$ 1.755,04</td><td class="num">2.621</td><td class="num">145.278</td><td class="num">R$ 12,08</td><td class="num">R$ 0,67</td><td class="num">1,80%</td><td class="num">1.056</td><td class="num">R$ 1,66</td><td class="num">15,4%</td></tr>
+<tr><td>Edição 459</td><td>25/10/2026</td><td>18/10 a 24/10</td><td class="num">R$ 1.239,76</td><td class="num">1.666</td><td class="num">111.471</td><td class="num">R$ 11,12</td><td class="num">R$ 0,74</td><td class="num">1,49%</td><td class="num">733</td><td class="num">R$ 1,69</td><td class="num">13,6%</td></tr>
+<tr><td>Edição 460</td><td>01/11/2026</td><td>25/10 a 31/10</td><td class="num">R$ 1.721,95</td><td class="num">2.133</td><td class="num">152.493</td><td class="num">R$ 11,29</td><td class="num">R$ 0,81</td><td class="num">1,40%</td><td class="num">957</td><td class="num">R$ 1,80</td><td class="num">14,0%</td></tr>
+<tr><td>Edição 461</td><td>08/11/2026</td><td>01/11 a 07/11</td><td class="num">R$ 1.745,51</td><td class="num">2.415</td><td class="num">157.204</td><td class="num">R$ 11,10</td><td class="num">R$ 0,72</td><td class="num">1,54%</td><td class="num">1.206</td><td class="num">R$ 1,45</td><td class="num">14,4%</td></tr>
+<tr><td>Edição 462</td><td>15/11/2026</td><td>08/11 a 14/11</td><td class="num">R$ 1.755,04</td><td class="num">2.621</td><td class="num">145.278</td><td class="num">R$ 12,08</td><td class="num">R$ 0,67</td><td class="num">1,80%</td><td class="num">1.056</td><td class="num">R$ 1,66</td><td class="num">15,4%</td></tr>
+<tr><td>Edição 463</td><td>22/11/2026</td><td>15/11 a 21/11</td><td class="num">R$ 1.753,08</td><td class="num">2.363</td><td class="num">130.776</td><td class="num">R$ 13,41</td><td class="num">R$ 0,74</td><td class="num">1,81%</td><td class="num">889</td><td class="num">R$ 1,97</td><td class="num">14,6%</td></tr>
+<tr class="row-bf"><td><span class="tag-bf tag-black">Black Friday</span></td><td>29/11/2026</td><td>22/11 a 28/11</td><td class="num">R$ 1.757,41</td><td class="num">1.799</td><td class="num">116.774</td><td class="num">R$ 15,05</td><td class="num">R$ 0,98</td><td class="num">1,54%</td><td class="num">607</td><td class="num">R$ 2,90</td><td class="num">79,7%</td></tr>
           </tbody>
           <tbody>
-            <tr class="tfoot-row"><td>Total</td><td></td><td>15/09 a 14/11</td><td class="num">R$ 13.482,65</td><td class="num">15.211</td><td class="num">1.632.741</td><td class="num">R$ 8,26</td><td class="num">R$ 0,89</td><td class="num">0,93%</td><td class="num">8.486</td><td class="num">R$ 1,59</td><td class="num">13,2%</td></tr>
+            <tr class="tfoot-row"><td>Total</td><td></td><td>15/09 a 28/11</td><td class="num">R$ 16.993,14</td><td class="num">19.373</td><td class="num">1.880.291</td><td class="num">R$ 9,04</td><td class="num">R$ 0,88</td><td class="num">1,03%</td><td class="num">9.982</td><td class="num">R$ 1,70</td><td class="num">17,4%</td></tr>
           </tbody>
         </table>
+      <div class="obs-line">Linha em destaque: <b>Black Friday</b> (semana de 22/11 a 28/11, sorteio em 29/11), incluída no Total.</div>
       </div>
     </div>
 
-    <div class="section-title">TRÁFEGO POR CAMPANHA <span class="st-period">15/09 a 14/11/2026</span></div>
+    <div class="section-title">TRÁFEGO POR CAMPANHA <span class="st-period">15/09 a 28/11/2026</span></div>
     <div class="content">
       <div class="table-scroll">
         <table>
           <thead><tr><th>Campanha</th><th class="num">Sessões</th><th class="num">Tx. Engajamento</th><th class="num">Pageviews</th></tr></thead>
           <tbody>
-            <tr><td>institucional-a_15-09-2026</td><td class="num">1.481</td><td class="num">18,9%</td><td class="num">1.658</td></tr>
-            <tr><td>institucional-b_25-09-2026</td><td class="num">953</td><td class="num">20,4%</td><td class="num">1.048</td></tr>
-            <tr><td>institucional-b-gif_25-09-2026</td><td class="num">953</td><td class="num">18,2%</td><td class="num">1.077</td></tr>
-            <tr><td>ed-454-premiacao</td><td class="num">671</td><td class="num">7,7%</td><td class="num">695</td></tr>
-            <tr><td>ed-455-premiacao</td><td class="num">360</td><td class="num">5,6%</td><td class="num">368</td></tr>
-            <tr><td>ed-456-premiacao</td><td class="num">230</td><td class="num">5,2%</td><td class="num">234</td></tr>
-            <tr><td>ed-457-premiacao</td><td class="num">321</td><td class="num">8,7%</td><td class="num">333</td></tr>
-            <tr><td>ed-458-premiacao</td><td class="num">528</td><td class="num">13,3%</td><td class="num">587</td></tr>
-            <tr><td>ed-459-premiacao</td><td class="num">529</td><td class="num">8,3%</td><td class="num">556</td></tr>
-            <tr><td>ed-460-premiacao</td><td class="num">733</td><td class="num">10,5%</td><td class="num">779</td></tr>
-            <tr><td>ed-461-premiacao</td><td class="num">404</td><td class="num">9,2%</td><td class="num">437</td></tr>
-            <tr><td>ed-461-premiacao-gif</td><td class="num">541</td><td class="num">10,0%</td><td class="num">594</td></tr>
-            <tr><td>ed-462-premiacao</td><td class="num">369</td><td class="num">11,9%</td><td class="num">410</td></tr>
-            <tr><td>ed-462-premiacao-gif</td><td class="num">413</td><td class="num">8,5%</td><td class="num">441</td></tr>
+<tr><td>institucional-a_15-09-2026</td><td class="num">1.490</td><td class="num">19,3%</td><td class="num">1.673</td></tr>
+<tr><td>institucional-b_25-09-2026</td><td class="num">1.040</td><td class="num">21,6%</td><td class="num">1.147</td></tr>
+<tr><td>institucional-b-gif_25-09-2026</td><td class="num">1.027</td><td class="num">18,7%</td><td class="num">1.164</td></tr>
+<tr><td>ed-454-premiacao</td><td class="num">671</td><td class="num">7,7%</td><td class="num">695</td></tr>
+<tr><td>ed-455-premiacao</td><td class="num">360</td><td class="num">5,6%</td><td class="num">368</td></tr>
+<tr><td>ed-456-premiacao</td><td class="num">230</td><td class="num">5,2%</td><td class="num">234</td></tr>
+<tr><td>ed-457-premiacao</td><td class="num">321</td><td class="num">8,7%</td><td class="num">333</td></tr>
+<tr><td>ed-458-premiacao</td><td class="num">528</td><td class="num">13,3%</td><td class="num">587</td></tr>
+<tr><td>ed-459-premiacao</td><td class="num">533</td><td class="num">8,8%</td><td class="num">560</td></tr>
+<tr><td>ed-460-premiacao</td><td class="num">733</td><td class="num">10,5%</td><td class="num">779</td></tr>
+<tr><td>ed-461-premiacao</td><td class="num">405</td><td class="num">9,4%</td><td class="num">438</td></tr>
+<tr><td>ed-461-premiacao-gif</td><td class="num">544</td><td class="num">10,3%</td><td class="num">601</td></tr>
+<tr><td>ed-462-premiacao</td><td class="num">371</td><td class="num">12,1%</td><td class="num">413</td></tr>
+<tr><td>ed-462-premiacao-gif</td><td class="num">421</td><td class="num">8,3%</td><td class="num">449</td></tr>
+<tr><td>ed-463-premiacao</td><td class="num">295</td><td class="num">9,2%</td><td class="num">313</td></tr>
+<tr><td>ed-463-premiacao-gif</td><td class="num">481</td><td class="num">12,7%</td><td class="num">529</td></tr>
+<tr class="row-bf"><td>ed-464-BLACK-FRIDAY</td><td class="num">531</td><td class="num">86,6%</td><td class="num">624</td></tr>
+<tr><td>ed-465-premiacao</td><td class="num">1</td><td class="num">100,0%</td><td class="num">3</td></tr>
           </tbody>
           <tbody>
-            <tr class="tfoot-row"><td>Total</td><td class="num">8.486</td><td class="num">13,2%</td><td class="num">9.217</td></tr>
+            <tr class="tfoot-row"><td>Total</td><td class="num">9.982</td><td class="num">17,4%</td><td class="num">10.910</td></tr>
           </tbody>
         </table>
       </div>
@@ -317,7 +329,7 @@
           <tbody id="tbodyCitiesProg"></tbody>
         </table>
       </div>
-      <div class="upd-tag upd-ok">✓ Cidades: dados atualizados até 09/11/2026</div>
+      <div class="upd-tag upd-old">⚠ Cidades: dados atualizados até 09/11/2026 · aguardando nova planilha</div>
     </div>
 
     <div class="section-title">PEÇAS DE EXEMPLO</div>
@@ -366,6 +378,14 @@
         <div class="creative-card">
           <div class="creative-frame"><img src="assets/peca-edicao-463.png" alt="Peça Edição 463 Super Minas" loading="lazy"></div>
           <div class="creative-caption"><span class="tag tag-prog">Edição 463</span> 728x90</div>
+        </div>
+        <div class="creative-card">
+          <div class="creative-frame"><img src="assets/peca-black-friday.png" alt="Peça Black Friday Super Minas" loading="lazy"></div>
+          <div class="creative-caption"><span class="tag tag-prog">Black Friday</span> 728x90</div>
+        </div>
+        <div class="creative-card">
+          <div class="creative-frame"><img src="assets/peca-edicao-465-natal.png" alt="Peça Natal Edição 465 Super Minas" loading="lazy"></div>
+          <div class="creative-caption"><span class="tag tag-prog">Edição 465 · Natal</span> 728x90</div>
         </div>
         <div class="creative-card">
           <div class="creative-frame"><img src="assets/peca-institucional-b.png" alt="Peça institucional B Super Minas" loading="lazy"></div>
@@ -620,22 +640,28 @@ function weeklyChart(canvasId, panelId, barColor){
   const iInv=heads.indexOf('Investimento'), iClk=heads.indexOf('Cliques'), iSes=heads.indexOf('Sessões');
   const num = s => { const v=parseFloat(s.replace('R$','').replace(/\./g,'').replace(',','.').trim()); return isNaN(v)?null:v; };
   const rows = [...table.tBodies[0].rows];
-  const labels = rows.map(r => ['Ed. '+r.cells[0].textContent.replace('Edição','').trim(), r.cells[2].textContent.trim()]);
-  const spend  = rows.map(r => num(r.cells[iInv].textContent));
-  const clicks = rows.map(r => num(r.cells[iClk].textContent));
-  const sess   = rows.map(r => num(r.cells[iSes].textContent));
+  const kind = r => r.classList.contains('row-bf') ? 'bf' : (r.classList.contains('row-esq') ? 'esq' : 'ed');
+  const endOf = r => r.cells[2].textContent.trim().split(' a ').pop();
+  const groups = [];
+  rows.forEach(r => { const e=endOf(r); let g=groups.find(x => x.end===e); if(!g){ g={end:e, rows:[], period:r.cells[2].textContent.trim()}; groups.push(g); } g.rows.push(r); });
+  const hasHL = rows.some(r => kind(r)!=='ed');
+  const short = r => { const nm=r.cells[0].textContent.trim(); const k=kind(r); return k==='esq' ? 'Esquenta' : (k==='bf' ? 'Black Friday' : (/^Edição/.test(nm) ? 'Ed. '+nm.replace('Edição','').trim() : nm)); };
+  const names = groups.map(g => g.rows.map(short)); const labels = groups.map((g,i) => names[i].length>1 ? [names[i][0], '+ '+names[i].slice(1).join(' + '), g.period] : [names[i][0], g.period]);
+  const sum = (g,i,k) => { const v=g.rows.filter(r => !k || kind(r)===k).map(r => num(r.cells[i].textContent)).filter(x => x!==null); return v.length ? v.reduce((a,b) => a+b, 0) : null; };
+  const bars = hasHL ? [ {label:'Investimento · Edição', k:'ed', color:barColor}, {label:'Investimento · Esquenta Black', k:'esq', color:'#f5a300'}, {label:'Investimento · Black Friday', k:'bf', color:'#1a1a2e'} ] : [ {label:'Investimento (R$)', k:null, color:barColor} ];
+  const barSets = bars.map(b => ({ type:'bar', label:b.label, data:groups.map(g => sum(g,iInv,b.k)), backgroundColor:b.color, borderRadius:4, maxBarThickness:46, yAxisID:'y', stack:'inv', order:2 })).filter(s => s.data.some(v => v!==null));
+  const clicks = groups.map(g => sum(g,iClk,null)), sess = groups.map(g => sum(g,iSes,null));
   new Chart(document.getElementById(canvasId), {
-    data:{ labels, datasets:[
-      { type:'bar',  label:'Investimento (R$)', data:spend,  backgroundColor:barColor, borderRadius:4, maxBarThickness:46, yAxisID:'y',  order:2 },
-      { type:'line', label:'Cliques',           data:clicks, borderColor:'#1a1a2e', backgroundColor:'#1a1a2e', tension:.25, pointRadius:4, yAxisID:'y1', order:1 },
-      { type:'line', label:'Sessões (GA4)',     data:sess,   borderColor:'#2e7d32', backgroundColor:'#2e7d32', tension:.25, pointRadius:4, yAxisID:'y1', order:0 }
+    data:{ labels, datasets:[ ...barSets,
+      { type:'line', label:'Cliques',       data:clicks, borderColor:'#1a1a2e', backgroundColor:'#1a1a2e', tension:.25, pointRadius:4, yAxisID:'y1', order:1 },
+      { type:'line', label:'Sessões (GA4)', data:sess,   borderColor:'#2e7d32', backgroundColor:'#2e7d32', tension:.25, pointRadius:4, yAxisID:'y1', order:0 }
     ]},
     options:{ responsive:true, maintainAspectRatio:false, interaction:{ mode:'index', intersect:false },
       plugins:{ legend:{ position:'bottom', labels:{ boxWidth:10, font:{size:10} } }, datalabels:{ display:false },
-        tooltip:{ filter:(c)=> c.parsed.y!==null && !isNaN(c.parsed.y), callbacks:{ title:(items)=>{ const l=items[0].chart.data.labels[items[0].dataIndex]; return Array.isArray(l)?l.join(' · '):String(l); }, label:(c)=>{ const v=c.parsed.y; const bar=(c.dataset.type==='bar'); return ' '+c.dataset.label+': '+(bar?'R$ '+v.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2}):v.toLocaleString('pt-BR')); } } } },
-      scales:{ x:{ grid:{display:false}, ticks:baseTicks() },
-        y:{ position:'left', grid:baseGrid(), ticks:{...baseTicks(), callback:(v)=>'R$'+v.toLocaleString('pt-BR')}, beginAtZero:true },
-        y1:{ position:'right', grid:{display:false}, ticks:baseTicks(), beginAtZero:true } } }
+        tooltip:{ filter:(c)=> c.parsed.y!==null && !isNaN(c.parsed.y), callbacks:{ title:(items)=>{ const i=items[0].dataIndex; return names[i].join(' + ')+' · '+groups[i].period; }, label:(c)=>{ const v=c.parsed.y; const bar=(c.dataset.type==='bar'); return ' '+c.dataset.label+': '+(bar?'R$ '+v.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2}):v.toLocaleString('pt-BR')); }, footer:(items)=>{ const b=items.filter(i => i.dataset.type==='bar'); if(b.length<2) return ''; const t=b.reduce((s,i) => s+i.parsed.y, 0); return 'Total da semana: R$ '+t.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2}); } } } },
+      scales:{ x:{ stacked:true, grid:{display:false}, ticks:{...baseTicks(), maxRotation:0, minRotation:0, autoSkip:false} },
+        y:{ stacked:true, position:'left', grid:baseGrid(), ticks:{...baseTicks(), callback:(v)=>'R$'+v.toLocaleString('pt-BR')}, beginAtZero:true },
+        y1:{ stacked:false, position:'right', grid:{display:false}, ticks:baseTicks(), beginAtZero:true } } }
   });
 }
 weeklyChart('chartProgCombo','panel-prog','#f9ae00');
