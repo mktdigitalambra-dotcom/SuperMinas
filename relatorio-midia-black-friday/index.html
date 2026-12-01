@@ -859,7 +859,7 @@ table.tq tr.tot td{background:#f1f1ec!important;border-top:2px solid rgba(0,0,0,
    ===================================================================== */
 const CONFIG = {
   titulo: 'Black Friday 2026',
-  atualizadoEm: '2026-11-27'    // Esquenta fechado em 21/11; Black Friday com mídia até 25/11 (parcial) e BI até 24/11
+  atualizadoEm: '2026-12-01'    // Esquenta fechado em 21/11; Black Friday com mídia até 25/11 (parcial) e BI até 24/11
 };
 
 // Plataformas disponíveis. "imposto" é aplicado sobre o investimento quando o
@@ -923,7 +923,7 @@ const DATA = {
       }
     },
     alcanceDiarioPlat: {},
-    alcanceDiario: {'2026-11-22': 365225, '2026-11-23': 547573, '2026-11-24': 8772, '2026-11-25': 138505, '2026-11-26': 151535, '2026-11-27': 72165},   // Meta: soma do alcance das campanhas no dia
+    alcanceDiario: {'2026-11-22': 365225, '2026-11-23': 547573, '2026-11-24': 8772, '2026-11-25': 138505, '2026-11-26': 151535, '2026-11-27': 164780, '2026-11-28': 254108},   // Meta: soma do alcance das campanhas no dia
     plataformas: ['meta', 'google', 'programatica'],
     insightsGeral: { positivos: [], eficiencia: [], atencao: [], otimizacoes: [], aprendizados: [] },
     esquentaConversao: { metodo: null, leadsCompraram: null, receitaLeads: null, reativadosCompraram: null, receitaReativados: null },
@@ -937,19 +937,19 @@ const DATA = {
         inicio: '2026-11-22', fim: '2026-11-28',
         plataformas: ['meta', 'google', 'programatica'],
         ticket: null,
-        // destino: site (não há LP). GA4 do site, sessões de mídia paga (google/facebook/programatica cpc), 22–25/11 (27/11 parcial)
+        // destino: site (não há LP). GA4 do site, sessões de mídia paga (google/facebook/programatica cpc), 22–25/11
         lp: { urls: ['https://site.superminascap.com/'], site: true, sessoes: 15205, usuarios: 9854, usuariosUnicos: 10963,
           funil: { produto: 2131, carrinho: 1130, checkout: 843, compraSessoes: 421, compras: 450 },
-          nota: 'GA4 do site do Super Minas (propriedade 260405056), 22–25/11 (27/11 parcial), só sessões de mídia paga (Google, Meta e Programática). Etapas do funil = sessões com o evento: view_item, add_to_cart, begin_checkout e purchase. Compras do GA4 usam último clique e não batem com as compras atribuídas pelas plataformas.' },
+          nota: 'GA4 do site do Super Minas (propriedade 260405056), 22–25/11, só sessões de mídia paga (Google, Meta e Programática). Etapas do funil = sessões com o evento: view_item, add_to_cart, begin_checkout e purchase. Compras do GA4 usam último clique e não batem com as compras atribuídas pelas plataformas.' },
         planejado: {},
-        alcance: { meta: 989362 },   // 22–27/11: soma do alcance das campanhas no período (Windsor); pode haver sobreposição
+        alcance: { meta: 1128114 },   // 22–28/11: soma do alcance das campanhas no período (Windsor); pode haver sobreposição
         // meta da mídia — "Super Minas - Projeções BF.xlsx" (SharePoint Marketing): mídia desejada 15.840; mínima 14.400
         metaMidia: { desejada: 15840, minima: 14400 },
         // dia sem saldo no Meta (conta principal): sem entrega o dia inteiro
         semSaldo: { data: '2026-11-24', plataforma: 'meta', texto: 'Meta sem saldo' },
         campanhas: [],
         midia: [
-          // Windsor.ai (APIs do Meta e do Google), atualizado em 27/11: Meta = campanhas BLACK (contas CA - Super Minas_Nova e Vitalícia); Google = todas as campanhas da semana. 27/11 parcial. Programática: relatório até 25/11.
+          // FECHAMENTO · Windsor.ai (APIs do Meta e do Google), puxado em 01/12: Meta = campanhas BLACK (contas CA - Super Minas_Nova e Vitalícia); Google = todas as campanhas da semana; 22–28/11 completos. Programática: relatório até 25/11.
           // 24/11: conta principal do Meta sem saldo (sem investimento); as compras do dia são atribuições de dias anteriores e só a campanha _VT (Vitalícia) rodou.
           { data: '2026-11-22', plataforma: 'meta', campanha: 'ALCANCE_super_minas_BLACK-2026', investimento: 705.22, impressoes: 358591, cliques: 552, lpv: 91, conversoes: 17, receita: 165 },
           { data: '2026-11-22', plataforma: 'meta', campanha: 'TRAFEGO_super_minas_BLACK-2026', investimento: 511.05, impressoes: 67900, cliques: 1843, lpv: 940, conversoes: 12, receita: 100 },
@@ -961,53 +961,62 @@ const DATA = {
           { data: '2026-11-24', plataforma: 'meta', campanha: 'ALCANCE_super_minas_BLACK-2026', investimento: 0, impressoes: 0, cliques: 0, lpv: 0, conversoes: 16, receita: 125 },
           { data: '2026-11-24', plataforma: 'meta', campanha: 'CONVERSAO_super_minas_BLACK-2026', investimento: 0, impressoes: 0, cliques: 0, lpv: 1, conversoes: 57, receita: 670 },
           { data: '2026-11-24', plataforma: 'meta', campanha: 'REMARKETING_Super_Minas_BLACK-2026', investimento: 0, impressoes: 0, cliques: 0, lpv: 1, conversoes: 29, receita: 265 },
-          { data: '2026-11-24', plataforma: 'meta', campanha: 'CONVERSAO_super_minas_BLACK-2026_VT', investimento: 83.19, impressoes: 13466, cliques: 250, lpv: 113, conversoes: 64, receita: 630 },
+          { data: '2026-11-24', plataforma: 'meta', campanha: 'CONVERSAO_super_minas_BLACK-2026_VT', investimento: 83.21, impressoes: 13468, cliques: 250, lpv: 113, conversoes: 64, receita: 630 },
           { data: '2026-11-25', plataforma: 'meta', campanha: 'ALCANCE_super_minas_BLACK-2026', investimento: 106.76, impressoes: 51526, cliques: 68, lpv: 17, conversoes: 9, receita: 70 },
           { data: '2026-11-25', plataforma: 'meta', campanha: 'TRAFEGO_super_minas_BLACK-2026', investimento: 558.92, impressoes: 27036, cliques: 1488, lpv: 909, conversoes: 5, receita: 45 },
           { data: '2026-11-25', plataforma: 'meta', campanha: 'CONVERSAO_super_minas_BLACK-2026', investimento: 688.09, impressoes: 78510, cliques: 1067, lpv: 448, conversoes: 256, receita: 2435 },
           { data: '2026-11-25', plataforma: 'meta', campanha: 'REMARKETING_Super_Minas_BLACK-2026', investimento: 363.88, impressoes: 42675, cliques: 678, lpv: 204, conversoes: 150, receita: 1765 },
           { data: '2026-11-25', plataforma: 'meta', campanha: 'CONVERSAO_super_minas_BLACK-2026_VT', investimento: 186.7, impressoes: 30477, cliques: 403, lpv: 154, conversoes: 111, receita: 1100 },
-          { data: '2026-11-26', plataforma: 'meta', campanha: 'ALCANCE_super_minas_BLACK-2026', investimento: 135.81, impressoes: 59777, cliques: 91, lpv: 16, conversoes: 20, receita: 230 },
-          { data: '2026-11-26', plataforma: 'meta', campanha: 'TRAFEGO_super_minas_BLACK-2026', investimento: 488.71, impressoes: 19649, cliques: 1289, lpv: 838, conversoes: 5, receita: 40 },
-          { data: '2026-11-26', plataforma: 'meta', campanha: 'CONVERSAO_super_minas_BLACK-2026', investimento: 677.27, impressoes: 87118, cliques: 898, lpv: 367, conversoes: 286, receita: 2910 },
-          { data: '2026-11-26', plataforma: 'meta', campanha: 'REMARKETING_Super_Minas_BLACK-2026', investimento: 335.53, impressoes: 42432, cliques: 560, lpv: 165, conversoes: 163, receita: 1670 },
-          { data: '2026-11-26', plataforma: 'meta', campanha: 'CONVERSAO_super_minas_BLACK-2026_VT', investimento: 153.05, impressoes: 22348, cliques: 336, lpv: 144, conversoes: 96, receita: 915 },
-          { data: '2026-11-27', plataforma: 'meta', campanha: 'ALCANCE_super_minas_BLACK-2026', investimento: 55.12, impressoes: 22384, cliques: 29, lpv: 2, conversoes: 14, receita: 115 },
-          { data: '2026-11-27', plataforma: 'meta', campanha: 'TRAFEGO_super_minas_BLACK-2026', investimento: 225.52, impressoes: 8797, cliques: 528, lpv: 347, conversoes: 4, receita: 40 },
-          { data: '2026-11-27', plataforma: 'meta', campanha: 'CONVERSAO_super_minas_BLACK-2026', investimento: 415.95, impressoes: 43347, cliques: 449, lpv: 182, conversoes: 161, receita: 1820 },
-          { data: '2026-11-27', plataforma: 'meta', campanha: 'REMARKETING_Super_Minas_BLACK-2026', investimento: 212.14, impressoes: 20761, cliques: 326, lpv: 94, conversoes: 98, receita: 1005 },
-          { data: '2026-11-27', plataforma: 'meta', campanha: 'CONVERSAO_super_minas_BLACK-2026_VT', investimento: 68.9, impressoes: 7459, cliques: 148, lpv: 60, conversoes: 52, receita: 440 },
-          { data: '2026-11-22', plataforma: 'google', campanha: 'SEARCH_super-minas_AON', objetivo: 'conversao', investimento: 80.2916, impressoes: 1019, cliques: 424, conversoes: 7.267, receita: 105.8384 },
-          { data: '2026-11-22', plataforma: 'google', campanha: 'PMAX_super-minas_AON', objetivo: 'conversao', investimento: 225.083, impressoes: 37714, cliques: 1900, conversoes: 119.2711, receita: 1562.6367 },
-          { data: '2026-11-22', plataforma: 'google', campanha: 'DEMAND-GEN_super-minas_AON', objetivo: 'trafego', investimento: 58.0419, impressoes: 5177, cliques: 74, conversoes: 12.8037, receita: 141.1343 },
+          { data: '2026-11-26', plataforma: 'meta', campanha: 'ALCANCE_super_minas_BLACK-2026', investimento: 135.92, impressoes: 59817, cliques: 91, lpv: 16, conversoes: 20, receita: 230 },
+          { data: '2026-11-26', plataforma: 'meta', campanha: 'TRAFEGO_super_minas_BLACK-2026', investimento: 488.77, impressoes: 19654, cliques: 1291, lpv: 838, conversoes: 5, receita: 40 },
+          { data: '2026-11-26', plataforma: 'meta', campanha: 'CONVERSAO_super_minas_BLACK-2026', investimento: 677.39, impressoes: 87141, cliques: 899, lpv: 367, conversoes: 286, receita: 2910 },
+          { data: '2026-11-26', plataforma: 'meta', campanha: 'REMARKETING_Super_Minas_BLACK-2026', investimento: 335.72, impressoes: 42445, cliques: 561, lpv: 165, conversoes: 163, receita: 1670 },
+          { data: '2026-11-26', plataforma: 'meta', campanha: 'CONVERSAO_super_minas_BLACK-2026_VT', investimento: 153.11, impressoes: 22356, cliques: 336, lpv: 144, conversoes: 96, receita: 915 },
+          { data: '2026-11-27', plataforma: 'meta', campanha: 'ALCANCE_super_minas_BLACK-2026', investimento: 148.53, impressoes: 57521, cliques: 77, lpv: 10, conversoes: 26, receita: 265 },
+          { data: '2026-11-27', plataforma: 'meta', campanha: 'TRAFEGO_super_minas_BLACK-2026', investimento: 504.74, impressoes: 18829, cliques: 1150, lpv: 746, conversoes: 9, receita: 90 },
+          { data: '2026-11-27', plataforma: 'meta', campanha: 'CONVERSAO_super_minas_BLACK-2026', investimento: 1070.22, impressoes: 111373, cliques: 1153, lpv: 500, conversoes: 461, receita: 4835 },
+          { data: '2026-11-27', plataforma: 'meta', campanha: 'REMARKETING_Super_Minas_BLACK-2026', investimento: 681.68, impressoes: 69824, cliques: 1127, lpv: 307, conversoes: 318, receita: 3170 },
+          { data: '2026-11-27', plataforma: 'meta', campanha: 'CONVERSAO_super_minas_BLACK-2026_VT', investimento: 181.7, impressoes: 19491, cliques: 392, lpv: 155, conversoes: 119, receita: 1135 },
+          { data: '2026-11-28', plataforma: 'meta', campanha: 'ALCANCE_super_minas_BLACK-2026', investimento: 141.23, impressoes: 56609, cliques: 82, lpv: 18, conversoes: 73, receita: 815 },
+          { data: '2026-11-28', plataforma: 'meta', campanha: 'TRAFEGO_super_minas_BLACK-2026', investimento: 486.11, impressoes: 20601, cliques: 1142, lpv: 762, conversoes: 29, receita: 250 },
+          { data: '2026-11-28', plataforma: 'meta', campanha: 'CONVERSAO_super_minas_BLACK-2026', investimento: 2248.54, impressoes: 250443, cliques: 2661, lpv: 1454, conversoes: 2329, receita: 23570 },
+          { data: '2026-11-28', plataforma: 'meta', campanha: 'REMARKETING_Super_Minas_BLACK-2026', investimento: 1685.88, impressoes: 180766, cliques: 2096, lpv: 775, conversoes: 1809, receita: 18285 },
+          { data: '2026-11-28', plataforma: 'meta', campanha: 'CONVERSAO_super_minas_BLACK-2026_VT', investimento: 40.23, impressoes: 3993, cliques: 83, lpv: 48, conversoes: 111, receita: 990 },
+          { data: '2026-11-22', plataforma: 'google', campanha: 'SEARCH_super-minas_AON', objetivo: 'conversao', investimento: 80.2916, impressoes: 1019, cliques: 424, conversoes: 13.9571, receita: 164.2889 },
+          { data: '2026-11-22', plataforma: 'google', campanha: 'PMAX_super-minas_AON', objetivo: 'conversao', investimento: 225.0733, impressoes: 37709, cliques: 1900, conversoes: 200.1594, receita: 2567.1049 },
+          { data: '2026-11-22', plataforma: 'google', campanha: 'DEMAND-GEN_super-minas_AON', objetivo: 'trafego', investimento: 58.0419, impressoes: 5177, cliques: 74, conversoes: 17.8131, receita: 186.6074 },
           { data: '2026-11-22', plataforma: 'google', campanha: 'YOU_Black-Friday', objetivo: 'video', investimento: 13.8417, impressoes: 59, cliques: 0, videoViews: 47 },
-          { data: '2026-11-23', plataforma: 'google', campanha: 'SEARCH_super-minas_AON', objetivo: 'conversao', investimento: 98.4702, impressoes: 1254, cliques: 549, conversoes: 20.9038, receita: 229.3174 },
-          { data: '2026-11-23', plataforma: 'google', campanha: 'PMAX_super-minas_AON', objetivo: 'conversao', investimento: 221.9706, impressoes: 34277, cliques: 468, conversoes: 84.0547, receita: 864.5207 },
-          { data: '2026-11-23', plataforma: 'google', campanha: 'DEMAND-GEN_super-minas_AON', objetivo: 'trafego', investimento: 57.7627, impressoes: 6293, cliques: 69, conversoes: 6.8277, receita: 108.5559 },
+          { data: '2026-11-23', plataforma: 'google', campanha: 'SEARCH_super-minas_AON', objetivo: 'conversao', investimento: 98.4702, impressoes: 1254, cliques: 549, conversoes: 33.5009, receita: 417.5781 },
+          { data: '2026-11-23', plataforma: 'google', campanha: 'PMAX_super-minas_AON', objetivo: 'conversao', investimento: 221.795, impressoes: 34248, cliques: 467, conversoes: 154.8536, receita: 1612.763 },
+          { data: '2026-11-23', plataforma: 'google', campanha: 'DEMAND-GEN_super-minas_AON', objetivo: 'trafego', investimento: 57.7627, impressoes: 6293, cliques: 69, conversoes: 16.8134, receita: 212.5899 },
           { data: '2026-11-23', plataforma: 'google', campanha: 'YOU_Black-Friday', objetivo: 'video', investimento: 13.7915, impressoes: 108, cliques: 0, videoViews: 84 },
-          { data: '2026-11-24', plataforma: 'google', campanha: 'SEARCH_super-minas_AON', objetivo: 'conversao', investimento: 151.687, impressoes: 1321, cliques: 472, conversoes: 46.3462, receita: 462.3538 },
-          { data: '2026-11-24', plataforma: 'google', campanha: 'PMAX_super-minas_AON', objetivo: 'conversao', investimento: 204.8129, impressoes: 33577, cliques: 287, conversoes: 40.6779, receita: 413.166 },
-          { data: '2026-11-24', plataforma: 'google', campanha: 'DEMAND-GEN_super-minas_AON', objetivo: 'trafego', investimento: 144.3022, impressoes: 15271, cliques: 115, conversoes: 9.8846, receita: 94.3851 },
-          { data: '2026-11-24', plataforma: 'google', campanha: 'YOU_Black-Friday', objetivo: 'video', investimento: 13.5317, impressoes: 418, cliques: 0, videoViews: 344 },
-          { data: '2026-11-25', plataforma: 'google', campanha: 'SEARCH_super-minas_AON', objetivo: 'conversao', investimento: 103.1818, impressoes: 494, cliques: 214, conversoes: 28.0307, receita: 257.6056 },
-          { data: '2026-11-25', plataforma: 'google', campanha: 'PMAX_super-minas_AON', objetivo: 'conversao', investimento: 249.8645, impressoes: 36104, cliques: 642, conversoes: 127.6288, receita: 1354.9975 },
-          { data: '2026-11-25', plataforma: 'google', campanha: 'DEMAND-GEN_super-minas_AON', objetivo: 'trafego', investimento: 88.0571, impressoes: 8745, cliques: 60, conversoes: 10.2494, receita: 107.504 },
+          { data: '2026-11-24', plataforma: 'google', campanha: 'SEARCH_super-minas_AON', objetivo: 'conversao', investimento: 151.687, impressoes: 1321, cliques: 472, conversoes: 58.4984, receita: 679.774 },
+          { data: '2026-11-24', plataforma: 'google', campanha: 'PMAX_super-minas_AON', objetivo: 'conversao', investimento: 201.1005, impressoes: 33540, cliques: 281, conversoes: 160.2731, receita: 1736.5511 },
+          { data: '2026-11-24', plataforma: 'google', campanha: 'DEMAND-GEN_super-minas_AON', objetivo: 'trafego', investimento: 144.3022, impressoes: 15271, cliques: 115, conversoes: 38.1403, receita: 413.7262 },
+          { data: '2026-11-24', plataforma: 'google', campanha: 'YOU_Black-Friday', objetivo: 'video', investimento: 13.5276, impressoes: 417, cliques: 0, videoViews: 344 },
+          { data: '2026-11-25', plataforma: 'google', campanha: 'SEARCH_super-minas_AON', objetivo: 'conversao', investimento: 103.1818, impressoes: 494, cliques: 214, conversoes: 29.3022, receita: 280.0347 },
+          { data: '2026-11-25', plataforma: 'google', campanha: 'PMAX_super-minas_AON', objetivo: 'conversao', investimento: 249.8645, impressoes: 36095, cliques: 640, conversoes: 246.5587, receita: 2650.793 },
+          { data: '2026-11-25', plataforma: 'google', campanha: 'DEMAND-GEN_super-minas_AON', objetivo: 'trafego', investimento: 88.0571, impressoes: 8745, cliques: 60, conversoes: 28.4807, receita: 299.3177 },
           { data: '2026-11-25', plataforma: 'google', campanha: 'YOU_Black-Friday', objetivo: 'video', investimento: 13.0792, impressoes: 948, cliques: 0, videoViews: 516 },
-          { data: '2026-11-26', plataforma: 'google', campanha: 'SEARCH_super-minas_AON', objetivo: 'conversao', investimento: 97.086, impressoes: 838, cliques: 298, conversoes: 48.5882, receita: 604.135 },
-          { data: '2026-11-26', plataforma: 'google', campanha: 'PMAX_super-minas_AON', objetivo: 'conversao', investimento: 243.1865, impressoes: 36511, cliques: 507, conversoes: 52.1875, receita: 702.2548 },
-          { data: '2026-11-26', plataforma: 'google', campanha: 'DEMAND-GEN_super-minas_AON', objetivo: 'trafego', investimento: 90.9145, impressoes: 8843, cliques: 67, conversoes: 6.0977, receita: 59.4275 },
-          { data: '2026-11-26', plataforma: 'google', campanha: 'YOU_Black-Friday', objetivo: 'video', investimento: 13.2574, impressoes: 2037, cliques: 0, videoViews: 1333 },
-          { data: '2026-11-27', plataforma: 'google', campanha: 'SEARCH_super-minas_AON', objetivo: 'conversao', investimento: 85.8306, impressoes: 544, cliques: 195, conversoes: 28.8459, receita: 261.4968 },
-          { data: '2026-11-27', plataforma: 'google', campanha: 'PMAX_super-minas_AON', objetivo: 'conversao', investimento: 104.4733, impressoes: 15960, cliques: 148, conversoes: 15.6168, receita: 202.1123 },
-          { data: '2026-11-27', plataforma: 'google', campanha: 'DEMAND-GEN_super-minas_AON', objetivo: 'trafego', investimento: 42.5525, impressoes: 3829, cliques: 37, conversoes: 0.0, receita: 0.0 },
-          { data: '2026-11-27', plataforma: 'google', campanha: 'YOU_Black-Friday', objetivo: 'video', investimento: 6.119, impressoes: 690, cliques: 0, videoViews: 497 },
+          { data: '2026-11-26', plataforma: 'google', campanha: 'SEARCH_super-minas_AON', objetivo: 'conversao', investimento: 97.086, impressoes: 838, cliques: 298, conversoes: 52.7906, receita: 643.4086 },
+          { data: '2026-11-26', plataforma: 'google', campanha: 'PMAX_super-minas_AON', objetivo: 'conversao', investimento: 243.3749, impressoes: 36510, cliques: 508, conversoes: 335.2608, receita: 4013.4212 },
+          { data: '2026-11-26', plataforma: 'google', campanha: 'DEMAND-GEN_super-minas_AON', objetivo: 'trafego', investimento: 91.0761, impressoes: 8843, cliques: 67, conversoes: 56.6306, receita: 687.8056 },
+          { data: '2026-11-26', plataforma: 'google', campanha: 'YOU_Black-Friday', objetivo: 'video', investimento: 13.201, impressoes: 2037, cliques: 0, videoViews: 1333 },
+          { data: '2026-11-27', plataforma: 'google', campanha: 'SEARCH_super-minas_AON', objetivo: 'conversao', investimento: 104.6295, impressoes: 568, cliques: 202, conversoes: 50.4554, receita: 484.9 },
+          { data: '2026-11-27', plataforma: 'google', campanha: 'PMAX_super-minas_AON', objetivo: 'conversao', investimento: 284.0617, impressoes: 35514, cliques: 648, conversoes: 366.2382, receita: 4188.0235 },
+          { data: '2026-11-27', plataforma: 'google', campanha: 'DEMAND-GEN_super-minas_AON', objetivo: 'trafego', investimento: 91.6723, impressoes: 8181, cliques: 64, conversoes: 53.5155, receita: 580.6379 },
+          { data: '2026-11-27', plataforma: 'google', campanha: 'YOU_Black-Friday', objetivo: 'video', investimento: 13.5313, impressoes: 1778, cliques: 3, videoViews: 1215 },
+          { data: '2026-11-28', plataforma: 'google', campanha: 'SEARCH_super-minas_AON', objetivo: 'conversao', investimento: 601.3422, impressoes: 2914, cliques: 1212, conversoes: 328.1869, receita: 3214.2181 },
+          { data: '2026-11-28', plataforma: 'google', campanha: 'PMAX_super-minas_AON', objetivo: 'conversao', investimento: 1743.7307, impressoes: 166963, cliques: 2578, conversoes: 886.7344, receita: 10273.4931 },
+          { data: '2026-11-28', plataforma: 'google', campanha: 'DEMAND-GEN_super-minas_AON', objetivo: 'trafego', investimento: 91.2382, impressoes: 7638, cliques: 62, conversoes: 29.0258, receita: 329.6201 },
+          { data: '2026-11-28', plataforma: 'google', campanha: 'YOU_Black-Friday', objetivo: 'video', investimento: 13.5265, impressoes: 1758, cliques: 1, videoViews: 1165 },
           { data: '2026-11-22', plataforma: 'programatica', campanha: 'Super Minas - Set a Nov/2026 · Black', objetivo: 'trafego', investimento: 249.27, impressoes: 17460, cliques: 266 },
           { data: '2026-11-23', plataforma: 'programatica', campanha: 'Super Minas - Set a Nov/2026 · Black', objetivo: 'trafego', investimento: 249.8, impressoes: 18134, cliques: 237 },
           { data: '2026-11-24', plataforma: 'programatica', campanha: 'Super Minas - Set a Nov/2026 · Black', objetivo: 'trafego', investimento: 250.5, impressoes: 17931, cliques: 264 },
           { data: '2026-11-25', plataforma: 'programatica', campanha: 'Super Minas - Set a Nov/2026 · Black', objetivo: 'trafego', investimento: 92.6, impressoes: 5813, cliques: 88 }
         ],
         ga4: [
-          // GA4 do site (260405056): sessões de mídia paga por origem, 22–27/11 (27/11 parcial).
+          // GA4 do site (260405056): sessões de mídia paga por origem, 22–28/11.
           { data: '2026-11-22', prop: 'site', plataforma: 'meta', sessoes: 1735 },
           { data: '2026-11-22', prop: 'site', plataforma: 'google', sessoes: 6718 },
           { data: '2026-11-22', prop: 'site', plataforma: 'programatica', sessoes: 224 },
@@ -1023,9 +1032,13 @@ const DATA = {
           { data: '2026-11-26', prop: 'site', plataforma: 'meta', sessoes: 1374 },
           { data: '2026-11-26', prop: 'site', plataforma: 'google', sessoes: 1935 },
           { data: '2026-11-26', prop: 'site', plataforma: 'programatica', sessoes: 61 },
-          { data: '2026-11-27', prop: 'site', plataforma: 'meta', sessoes: 228 },
-          { data: '2026-11-27', prop: 'site', plataforma: 'google', sessoes: 284 },
-          { data: '2026-11-27', prop: 'site', plataforma: 'programatica', sessoes: 10 }
+          { data: '2026-11-27', prop: 'site', plataforma: 'meta', sessoes: 1580 },
+          { data: '2026-11-27', prop: 'site', plataforma: 'google', sessoes: 2378 },
+          { data: '2026-11-27', prop: 'site', plataforma: 'programatica', sessoes: 44 },
+          { data: '2026-11-27', prop: 'site', plataforma: 'rich-media', sessoes: 1 },
+          { data: '2026-11-28', prop: 'site', plataforma: 'meta', sessoes: 2797 },
+          { data: '2026-11-28', prop: 'site', plataforma: 'google', sessoes: 7669 },
+          { data: '2026-11-28', prop: 'site', plataforma: 'programatica', sessoes: 60 }
         ],
         erp: [],
         insights: { positivos: [], eficiencia: [], atencao: [], otimizacoes: [], aprendizados: [] }
@@ -1047,12 +1060,12 @@ const CONTEUDO = {
   superminas: {
     conclusao: {
       resultados: [
-        'Black Friday (22–27/11, 27/11 parcial): R$ 13,6 mil em Meta, Google e Programática e 2.814 compras atribuídas (Meta 2.149 + Google 665), CPA R$ 4,82 e ROAS 2,16.',
-        'No site, a mídia paga trouxe 22 mil sessões no período (GA4).'
+        'Black Friday (22–28/11): R$ 23,2 mil em Meta, Google e Programática e 10.261 compras atribuídas (Meta 7.104 + Google 3.157), CPA R$ 2,27 e ROAS 4,62. Pela receita da mídia são 21.491 títulos: 135,7% da meta desejada da mídia.',
+        'No site, a mídia paga trouxe 36 mil sessões no período (GA4).'
       ],
       aprendizados: [
-        'Meta Conversão concentrou as compras: 1.540 a CPA R$ 2,72.',
-        'No Google, PMAX + Search venderam 619 a CPA R$ 3,01.'
+        'Meta Conversão concentrou as compras: 4.347 a CPA R$ 1,75.',
+        'No Google, PMAX + Search venderam 2.917 a CPA R$ 1,51.'
       ],
       limitacoes: [
         'Em 24/11 a conta principal do Meta ficou sem investimento; as vendas do dia são atribuições de dias anteriores e uma campanha passou a rodar na conta Vitalícia.',
@@ -1068,8 +1081,8 @@ const CONTEUDO = {
       esquenta: { resumo: [], analise: {}, insights: [] },
       black: {
         resumo: [
-          'Investimento de R$ 13,6 mil em Meta, Google e Programática de 22 a 27/11 (27/11 parcial; Programática até 25/11), com foco em vendas no site.',
-          '2.814 compras atribuídas pelas plataformas, CPA R$ 4,82.'
+          'Investimento de R$ 23,2 mil em Meta, Google e Programática de 22 a 28/11 (Programática até 25/11), com foco em vendas no site.',
+          '10.261 compras atribuídas pelas plataformas, CPA R$ 2,27.'
         ],
         analise: {
           meta: { papel: 'Canal principal de vendas: Alcance, Tráfego, Conversão e Remarketing.', positivos: [], atencao: [], oportunidades: [] },
@@ -2167,7 +2180,7 @@ function renderDayTabs() {
   setEmpty('wPlatDay', !!msg || !window.Chart);
   $('#platDayHint').innerHTML = msg ? '' : V === 'geral' ? 'Só investimento: os resultados de cada fase são analisados nas abas de cada fase.'
     : esq ? (cadR ? 'Cadastros pelo GA4 da LP com origem nesta mídia.' : 'Leads atribuídos pelo pixel (cadastros do GA4 não confirmados nesta praça).')
-    : vendeu ? 'Compras atribuídas pela própria plataforma. Linha dourada: CPA do dia (dias com pelo menos 5 compras).' : 'Esta mídia não tem venda atribuída na Black: o gráfico mostra investimento e cliques por dia (27/11 parcial).';
+    : vendeu ? 'Compras atribuídas pela própria plataforma. Linha dourada: CPA do dia (dias com pelo menos 5 compras).' : 'Esta mídia não tem venda atribuída na Black: o gráfico mostra investimento e cliques por dia.';
   ['sv_imp', 'sv_cli', 'sv_alc'].forEach(kill);
   $('#svGrid').style.display = 'none'; $('#wPlatDay').style.display = '';
   if (!msg && V === 'black' && semVenda(p) && window.Chart) {
@@ -2179,7 +2192,7 @@ function renderDayTabs() {
     const temAlc = dates.some(d => ok(alc[d]));
     setEmpty('wSvAlc', !temAlc);
     if (temAlc) lineChart('sv_alc', dates, dates.map(d => ok(alc[d]) ? alc[d] : null), false, cor);
-    $('#platDayHint').innerHTML = 'Mídia sem venda atribuída na Black: os resultados são de mídia (impressões, cliques e alcance). 27/11 é dia parcial; UOL e Programática com relatório até 25/11.';
+    $('#platDayHint').innerHTML = 'Mídia sem venda atribuída na Black: os resultados são de mídia (impressões, cliques e alcance). UOL e Programática com relatório até 25/11.';
     return;
   }
   if (msg || !window.Chart) return;
@@ -2632,7 +2645,7 @@ function metaMidiaHtml(compacto) {
   const ult = [...new Set(rowsOf('midia', ['black']).map(r => r.data).filter(Boolean))].sort().pop();
   const ritmo = ult ? Math.min(1, dias(z.inicio, ult) / dias(z.inicio, z.fim)) : null;
   return `<div class="mm ${compacto ? 'mm-c' : ''}">
-    <div class="mm-h"><span>Meta da mídia · títulos vendidos</span><b>${nf(pc, 2)}%</b></div>
+    <div class="mm-h"><span>Meta da mídia · títulos vendidos${pc >= 100 ? ' · <em style="font-style:normal;color:#1F8A4C">✔ meta desejada superada</em>' : ''}</span><b>${nf(pc, 2)}%</b></div>
     <div class="mm-bar"><i style="width:${Math.min(pc, 100)}%"></i>${ritmo != null && ritmo < 1 ? `<em style="left:${ritmo * 100}%"></em>` : ''}</div>
     <small>Títulos vendidos pela mídia: ${F.int(v)} (receita da mídia ${F.brl(a.rec)} ÷ R$ 5; ${F.int(a.conv)} compras) · meta desejada: ${F.int(M.desejada)} (${nf(pc, 2)}%) · meta mínima: ${F.int(M.minima)} (${nf(v / M.minima * 100, 2)}%)${ritmo != null && ritmo < 1 ? ` · linha preta: ${nf(ritmo * 100, 0)}% da semana decorrida` : ''}</small>
   </div>`;
