@@ -859,7 +859,7 @@ table.tq tr.tot td{background:#f1f1ec!important;border-top:2px solid rgba(0,0,0,
    ===================================================================== */
 const CONFIG = {
   titulo: 'Black Friday 2026',
-  atualizadoEm: '2026-12-01'    // Esquenta fechado em 21/11; Black Friday com mídia até 25/11 (parcial) e BI até 24/11
+  atualizadoEm: '2026-12-01'    // Esquenta fechado em 21/11; Black Friday fechada (22–28/11)
 };
 
 // Plataformas disponíveis. "imposto" é aplicado sobre o investimento quando o
@@ -949,7 +949,7 @@ const DATA = {
         semSaldo: { data: '2026-11-24', plataforma: 'meta', texto: 'Meta sem saldo' },
         campanhas: [],
         midia: [
-          // FECHAMENTO · Windsor.ai (APIs do Meta e do Google), puxado em 01/12: Meta = campanhas BLACK (contas CA - Super Minas_Nova e Vitalícia); Google = todas as campanhas da semana; 22–28/11 completos. Programática: relatório até 25/11.
+          // FECHAMENTO · Windsor.ai (APIs do Meta e do Google), puxado em 01/12: Meta = campanhas BLACK (contas CA - Super Minas_Nova e Vitalícia); Google = todas as campanhas da semana; 22–28/11 completos. Programática: diário 22–24/11 + total 25–28/11 (print do período 22–28/11 menos os diários).
           // 24/11: conta principal do Meta sem saldo (sem investimento); as compras do dia são atribuições de dias anteriores e só a campanha _VT (Vitalícia) rodou.
           { data: '2026-11-22', plataforma: 'meta', campanha: 'ALCANCE_super_minas_BLACK-2026', investimento: 705.22, impressoes: 358591, cliques: 552, lpv: 91, conversoes: 17, receita: 165 },
           { data: '2026-11-22', plataforma: 'meta', campanha: 'TRAFEGO_super_minas_BLACK-2026', investimento: 511.05, impressoes: 67900, cliques: 1843, lpv: 940, conversoes: 12, receita: 100 },
@@ -1013,7 +1013,8 @@ const DATA = {
           { data: '2026-11-22', plataforma: 'programatica', campanha: 'Super Minas - Set a Nov/2026 · Black', objetivo: 'trafego', investimento: 249.27, impressoes: 17460, cliques: 266 },
           { data: '2026-11-23', plataforma: 'programatica', campanha: 'Super Minas - Set a Nov/2026 · Black', objetivo: 'trafego', investimento: 249.8, impressoes: 18134, cliques: 237 },
           { data: '2026-11-24', plataforma: 'programatica', campanha: 'Super Minas - Set a Nov/2026 · Black', objetivo: 'trafego', investimento: 250.5, impressoes: 17931, cliques: 264 },
-          { data: '2026-11-25', plataforma: 'programatica', campanha: 'Super Minas - Set a Nov/2026 · Black', objetivo: 'trafego', investimento: 92.6, impressoes: 5813, cliques: 88 }
+          // 25–28/11 sem quebra diária no portal: total 22–28/11 (R$ 1.757,41; 116.774 impressões; 1.799 cliques) menos os diários de 22–24/11. Entra nos totais, não nos gráficos diários.
+          { data: null, periodo: '25–28/11', plataforma: 'programatica', campanha: 'Super Minas - Set a Nov/2026 · Black', objetivo: 'trafego', investimento: 1007.84, impressoes: 63249, cliques: 1032 }
         ],
         ga4: [
           // GA4 do site (260405056): sessões de mídia paga por origem, 22–28/11.
@@ -1060,7 +1061,7 @@ const CONTEUDO = {
   superminas: {
     conclusao: {
       resultados: [
-        'Black Friday (22–28/11): R$ 23,2 mil em Meta, Google e Programática e 10.261 compras atribuídas (Meta 7.104 + Google 3.157), CPA R$ 2,27 e ROAS 4,62. Pela receita da mídia são 21.491 títulos: 135,7% da meta desejada da mídia.',
+        'Black Friday (22–28/11): R$ 24,2 mil em Meta, Google e Programática e 10.261 compras atribuídas (Meta 7.104 + Google 3.157), CPA R$ 2,35 e ROAS 4,45. Pela receita da mídia são 21.491 títulos: 135,7% da meta desejada da mídia.',
         'No site, a mídia paga trouxe 36 mil sessões no período (GA4).'
       ],
       aprendizados: [
@@ -1081,8 +1082,8 @@ const CONTEUDO = {
       esquenta: { resumo: [], analise: {}, insights: [] },
       black: {
         resumo: [
-          'Investimento de R$ 23,2 mil em Meta, Google e Programática de 22 a 28/11 (Programática até 25/11), com foco em vendas no site.',
-          '10.261 compras atribuídas pelas plataformas, CPA R$ 2,27.'
+          'Investimento de R$ 24,2 mil em Meta, Google e Programática de 22 a 28/11, com foco em vendas no site.',
+          '10.261 compras atribuídas pelas plataformas, CPA R$ 2,35.'
         ],
         analise: {
           meta: { papel: 'Canal principal de vendas: Alcance, Tráfego, Conversão e Remarketing.', positivos: [], atencao: [], oportunidades: [] },
@@ -2192,7 +2193,7 @@ function renderDayTabs() {
     const temAlc = dates.some(d => ok(alc[d]));
     setEmpty('wSvAlc', !temAlc);
     if (temAlc) lineChart('sv_alc', dates, dates.map(d => ok(alc[d]) ? alc[d] : null), false, cor);
-    $('#platDayHint').innerHTML = 'Mídia sem venda atribuída na Black: os resultados são de mídia (impressões, cliques e alcance). UOL e Programática com relatório até 25/11.';
+    $('#platDayHint').innerHTML = 'Mídia sem venda atribuída na Black: os resultados são de mídia (impressões, cliques e alcance). Programática sem quebra diária de 25 a 28/11: esses dias entram nos totais, não no gráfico.';
     return;
   }
   if (msg || !window.Chart) return;
