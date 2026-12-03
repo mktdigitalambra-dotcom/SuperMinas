@@ -42,6 +42,7 @@ window.BF = {praca: 'SM'};
 .bf-take{font-size:var(--cds-font-size-heading);line-height:1.45;margin:0;max-width:62ch}
 .bf-take b{font-weight:var(--cds-font-weight-medium);font-variant-numeric:tabular-nums}
 .bf-tabs{display:flex;flex-wrap:wrap;gap:var(--cds-gap-xs)}
+.bf-tabs[hidden],[data-so-praca][hidden]{display:none !important}
 .bf-tabs button{font:inherit;font-size:var(--cds-font-size-body);padding:var(--cds-pad-xs) var(--cds-pad-md);border:1px solid var(--color-border-line);border-radius:999px;background:var(--color-bg);color:var(--color-fg);cursor:pointer}
 .bf-tabs button[aria-pressed="true"]{background:var(--color-fg);color:var(--color-bg);border-color:var(--color-fg)}
 .bf-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:var(--cds-gap-md)}
@@ -149,11 +150,6 @@ window.BF = {praca: 'SM'};
     <p class="bf-sub">Título a R$5 · sorteio domingo 29/11/2026 · edição 464 · cada dia é comparado com o mesmo dia da semana de vendas das edições de referência</p>
     <p class="bf-take" id="resumo" data-draw="resumo_txt" data-source="resumo">—</p>
   </header>
-
-  <nav class="bf-tabs bf-modos" id="modos" aria-label="Visão" data-so-praca="MC SV">
-    <button type="button" data-modo="bf" aria-pressed="true">Black Friday</button>
-    <button type="button" data-modo="aq" aria-pressed="false">Aquecimento</button>
-  </nav>
   <section id="aquecimento" aria-label="Fechamento do aquecimento" data-draw="aquec" data-source="aquec"></section>
 
   <div class="bf-refs" id="referencias">
