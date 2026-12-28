@@ -6543,7 +6543,30 @@ function rNatal(){
   o+=wtNatal('esq');
   o+='<div style="margin-top:10px;font-size:10.5px;line-height:1.6;color:#4a4840">'+N.leitura.map(function(t){return '• '+t;}).join('<br>')+'</div>';
   o+='</div>';
-  el.innerHTML='<div class="ct2" style="margin:2px 0 8px;font-size:13px">1 · Esquenta</div>'+o+'<div class="ct2" style="margin:14px 0 8px;font-size:13px">2 · Edição de Natal</div>'+wtNatal();
+  el.innerHTML='<div class="ct2" style="margin:2px 0 8px;font-size:13px">1 · Esquenta</div>'+o+'<div class="ct2" style="margin:14px 0 8px;font-size:13px">2 · Edição de Natal</div>'+wtNatal()+rcsNatal();
+}
+// ===== RCS DE NATAL (SM) =====
+const NATAL_RCS = {"sm": {"d": "23/12 qua", "itens": [
+ {"b": "Engajados", "base": 1386, "entr": 817, "ab": 212, "cli": 30, "conv": 7, "rev": 140},
+ {"b": "Reativação", "base": 3176, "entr": 2313, "ab": 331, "cli": 41, "conv": 5, "rev": 100},
+ {"b": "Ativação", "base": 5171, "entr": 1040, "ab": 150, "cli": 17, "conv": 2, "rev": 40}]}};
+function rcsNatal(){
+  var R=NATAL_RCS[cap]; if(!R) return '';
+  var col=D[cap].col;
+  var n=function(v){ return (v||0).toLocaleString('pt-BR'); };
+  var pc=function(a,b){ return (b?a/b*100:0).toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2})+'%'; };
+  var T={b:'Total',base:0,entr:0,ab:0,cli:0,conv:0,rev:0};
+  R.itens.forEach(function(x){ ['base','entr','ab','cli','conv','rev'].forEach(function(k){T[k]+=x[k];}); });
+  var o='<div class="card" style="margin-bottom:.8rem"><div class="ct2">📱 Edição de Natal · RCS · '+R.d+'</div>';
+  o+='<div class="nb" style="font-size:10.5px;margin-bottom:10px">Envio, entrega, abertura e cliques pela Insider. Vendas e receita pelo GA4 (20 a 26/12).</div>';
+  o+='<div style="overflow-x:auto"><table style="table-layout:auto;font-size:11px"><thead><tr><th>Base</th><th style="text-align:right">Público</th><th style="text-align:right">Entregues</th><th style="text-align:right">Abertura</th><th style="text-align:right">Cliques</th><th style="text-align:right">Clique</th><th style="text-align:right">Vendas</th><th style="text-align:right">Receita</th></tr></thead><tbody>';
+  R.itens.concat([T]).forEach(function(x){
+    var t=(x===T);
+    o+='<tr'+(t?' style="font-weight:700;border-top:2px solid #e5e3dc"':'')+'><td style="font-weight:600">'+x.b+'</td><td style="text-align:right">'+n(x.base)+'</td><td style="text-align:right">'+n(x.entr)+'</td>'
+      +'<td style="text-align:right;font-weight:700;color:'+col+'">'+pc(x.ab,x.entr)+'</td><td style="text-align:right">'+n(x.cli)+'</td><td style="text-align:right">'+pc(x.cli,x.entr)+'</td>'
+      +'<td style="text-align:right">'+n(x.conv)+'</td><td style="text-align:right">R$ '+n(x.rev)+'</td></tr>';
+  });
+  return o+'</tbody></table></div></div>';
 }
 // ===== WEB TEMPLATES DE NATAL =====
 const NATAL_WT = {"mc": {"itens": [{"g": "Natal", "n": "Cronômetro de Natal", "onde": "home e resultados", "exib": 23274, "cli": 1315, "conv": 130, "rev": 3250, "est": true}, {"g": "Natal", "n": "Raspadinha de Natal", "onde": "pop-up", "exib": 1294, "cli": 104, "conv": 7, "rev": 170, "est": true}, {"g": "Mini esquenta", "n": "Mini esquenta de Natal", "onde": "faixa no topo e banner na página", "exib": null, "cli": null, "conv": 30, "rev": 740, "est": true}], "leitura": ["O cronômetro de Natal foi o web template que mais vendeu no Minas Cap: cerca de 130 vendas e R$ 3,3 mil, com 5,7% de clique.", "A Raspadinha de Natal teve 8% de clique e cerca de 7 vendas.", "A faixa e o banner do mini esquenta trouxeram cerca de 30 vendas."]}, "sm": {"itens": [{"g": "Natal", "n": "Cronômetro de Natal", "onde": "home e resultados", "exib": 21379, "cli": 1177, "conv": 69, "rev": 2000}, {"g": "Natal", "n": "Indireta de Natal", "onde": "compartilhar por WhatsApp", "exib": 398, "cli": 111, "conv": 1, "rev": 20}, {"g": "Natal", "n": "Raspadinha de Natal", "onde": "pop-up", "exib": 119, "cli": 6, "conv": 0, "rev": 0}], "leitura": ["O cronômetro de Natal trouxe 69 vendas e R$ 2.000, com 5,5% de clique.", "A Indireta de Natal teve o maior clique da semana (27,9%), mas quem recebeu quase não chegou ao site: 8 visitas e 1 venda.", "A Raspadinha de Natal teve pouca exibição e nenhuma venda."]}, "sv": {"itens": [{"g": "Natal", "n": "Cronômetro de Natal", "onde": "home e resultados", "exib": 11604, "cli": 538, "conv": 18, "rev": 400}, {"g": "Natal", "n": "Indireta de Natal", "onde": "compartilhar por WhatsApp", "exib": 142, "cli": 19, "conv": 0, "rev": 0}, {"g": "Natal", "n": "Raspadinha de Natal", "onde": "pop-up", "exib": 82, "cli": 7, "conv": 0, "rev": 0}], "leitura": ["O cronômetro de Natal trouxe 18 vendas e R$ 400, com 4,6% de clique.", "A Indireta de Natal teve 13,4% de clique e nenhuma venda: 2 visitas chegaram ao site pelo compartilhamento.", "A Raspadinha de Natal teve pouca exibição e nenhuma venda."]}};
